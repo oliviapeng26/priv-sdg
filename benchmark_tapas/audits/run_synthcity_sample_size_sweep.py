@@ -69,6 +69,19 @@ directly comparable to the committed ctgan one:
   python benchmark_tapas/audits/run_synthcity_sample_size_sweep.py --methods ctgan --batch-size 50 --tag bs50
 Seeding is left exactly as the committed ctgan audit ran it (seed_fix=False), so the
 batch size is the only thing that differs.
+
+Seed-fix arm (2026-11): --seed-fix builds the generator with SynthcityGenerator(
+seed_fix=True) (common.forced_synthcity_seed), so the per-fit seed reaches the GAN's
+training instead of being reset to 0 at mlp.py:146 / gan.py:231 (CTGANPlugin._fit does
+not forward random_state to TabularGAN, plugin_ctgan.py:239; see
+diagnostics/check_ctgan_seed.py). It needs --tag and no --batch-size, so the plugin
+default batch size is kept and the seed handling is the only thing that differs from
+the committed ctgan audit:
+  python benchmark_tapas/audits/run_synthcity_sample_size_sweep.py --methods ctgan --seed-fix --tag seedfix
+The arm gets its own pool at cache/ctgan_seedfix/ and its results under
+results/tuning/ctgan/seedfix/{stage}/ (the same layout as the tuning arms, and next to
+the fidelity/utility seedfix arm in synthetic_data/tuning/ctgan/seedfix/). A threat
+model cached with a different seed_fix is refused, never resumed.
 """
 
 import argparse
@@ -185,10 +198,14 @@ def export_pools(threat_model, cache_dir: Path) -> None:
 
 
 def run_method_sweep(method: str, stages: list, extra_plugin_kwargs: dict = None,
-                     tag: str = "") -> None:
+                     tag: str = "", seed_fix: bool = False) -> None:
     """tag names a tuning arm (its knob is already in extra_plugin_kwargs): the arm
     gets its own pool at cache/{method}_{tag}/ and its results under
-    results/tuning/{method}/{tag}/, so it never touches the committed sweep."""
+    results/tuning/{method}/{tag}/, so it never touches the committed sweep.
+
+    seed_fix (default False, which leaves every line below exactly as it was) builds
+    the generator with SynthcityGenerator(seed_fix=True); the seed-fix arm is a tagged
+    arm whose only difference is that flag."""
     cfg = METHOD_CONFIG[method]
     plugin_kwargs = {**cfg["plugin_kwargs"], **(extra_plugin_kwargs or {})}
     cache_dir = CACHE_DIR / (f"{method}_{tag}" if tag else method)
@@ -196,7 +213,7 @@ def run_method_sweep(method: str, stages: list, extra_plugin_kwargs: dict = None
     cache_dir.mkdir(parents=True, exist_ok=True)
 
     log.info(f"=== {method} (dp={cfg['dp']}, plugin_kwargs={plugin_kwargs}"
-             f"{', tag ' + tag if tag else ''}) ===")
+             f"{', tag ' + tag if tag else ''}{', seed_fix=True' if seed_fix else ''}) ===")
     log.info(f"    stages: {stages}   total fits = {stages[-1][0] + stages[-1][1]}")
 
     train_dataset, _, description = common.load_adult_datasets()
@@ -206,7 +223,7 @@ def run_method_sweep(method: str, stages: list, extra_plugin_kwargs: dict = None
     threat_model = common.build_or_load_threat_model(
         cache_dir=cache_dir, method=method, background_dataset=background,
         target_record=target, alternate_record=alternate, description=description,
-        epsilon=FORMAL_EPSILON, plugin_kwargs=plugin_kwargs,
+        epsilon=FORMAL_EPSILON, plugin_kwargs=plugin_kwargs, seed_fix=seed_fix,
     )
     gen = threat_model.atk_know_gen.generator
     log.info(f"    resuming at fit {getattr(gen, '_fit_counter', 0)} "
@@ -219,6 +236,14 @@ def run_method_sweep(method: str, stages: list, extra_plugin_kwargs: dict = None
     if got != want:
         raise RuntimeError(f"{cache_dir} was grown with batch_size={got}, but this run "
                            f"asks for {want}. Point at the right cache or delete this one.")
+    # Same guard for the seed handling. Pickles from before seed_fix existed have no
+    # attribute: they are seed_fix=False.
+    got_fix = bool(getattr(gen, "seed_fix", False))
+    if got_fix != seed_fix:
+        raise RuntimeError(f"{cache_dir} was grown with seed_fix={got_fix}, but this run "
+                           f"has seed_fix={seed_fix}. Use a different --tag, or point at "
+                           f"the right cache.")
+    log.info(f"    seed_fix={got_fix}")
 
     # Same seed before build_attacks for every method and every stage, so all
     # generators are probed by the same forests and the same 1500 random queries and
@@ -261,7 +286,8 @@ def run_method_sweep(method: str, stages: list, extra_plugin_kwargs: dict = None
                           num_train=num_train, num_test=num_test,
                           formal_epsilon=FORMAL_EPSILON if cfg["dp"] else None,
                           **({"tag": tag, "batch_size": plugin_kwargs.get("batch_size")}
-                             if tag else {}))
+                             if tag else {}),
+                          **({"seed_fix": True} if seed_fix else {}))
             rows.append(result)
             if summary is not None:
                 score_rows.extend(common._score_rows(method, attack, summary))
@@ -295,8 +321,18 @@ def main() -> int:
     parser.add_argument("--tag", default="",
                         help="names the tuning arm: own pool cache/{method}_{tag}/, "
                              "results under results/tuning/{method}/{tag}/")
+    parser.add_argument("--seed-fix", dest="seed_fix", action="store_true",
+                        help="seed-fix arm: build the generator with seed_fix=True so the "
+                             "per-fit seed reaches the GAN's training. Needs --tag; "
+                             "--batch-size is optional (default: the plugin's own). "
+                             "ctgan/dpgan only")
     args = parser.parse_args()
-    if args.batch_size is not None or args.tag:
+    if args.seed_fix:
+        if not args.tag:
+            parser.error("--seed-fix needs --tag: the arm gets its own pool and results")
+        if not set(args.methods) <= {"ctgan", "dpgan"}:
+            parser.error("--seed-fix applies to ctgan/dpgan only")
+    elif args.batch_size is not None or args.tag:
         if args.batch_size is None or not args.tag:
             parser.error("--batch-size and --tag go together: a tuning arm needs both")
         if not set(args.methods) <= {"ctgan", "dpgan"}:
@@ -322,9 +358,9 @@ def main() -> int:
     t0 = time.time()
     for method in args.methods:
         extra = device_kwargs if method in ("ctgan", "dpgan") else None
-        if args.tag:
+        if args.batch_size is not None:
             extra = {**extra, "batch_size": args.batch_size}
-        run_method_sweep(method, stages, extra, args.tag)
+        run_method_sweep(method, stages, extra, args.tag, seed_fix=args.seed_fix)
     log.info(f"=== all done in {(time.time() - t0) / 3600:.2f} h ===")
     return 0
 
