@@ -22,6 +22,13 @@ That is the layout evaluation/eval_fidelity.py and eval_utility.py read with
 DEVICE: the existing runs used cuda, so this refuses to run on cpu unless --allow-cpu
 (a cpu run would not be comparable to them).
 
+Batch-size arms (2026-11): --batch-size N --tag T is the seed-fixed twin of the unfixed
+tuning arms (generate_runs.py --batch-size N --tag bsN): same plugin kwargs plus
+batch_size=N, same seeds, same device, written to synthetic_data/tuning/ctgan/T/. A
+batch size needs an explicit --tag, so it can never land in the default seedfix/ folder.
+  python sdg/generate_ctgan_seedfix.py --batch-size 100 --tag bs100-seedfix
+  python sdg/generate_ctgan_seedfix.py --batch-size 50 --tag bs50-seedfix
+
 Run from the repo root on the GPU workstation:
   python sdg/generate_ctgan_seedfix.py                 # 5 seeds
   python sdg/generate_ctgan_seedfix.py --runs 1        # smoke test: seed 100 only
@@ -48,8 +55,7 @@ import generate_runs as gr                                        # noqa: E402
 from seeds import RUN_SEEDS, NUM_RUNS, set_all_seeds              # noqa: E402
 
 METHOD = "ctgan"
-TAG = "seedfix"
-OUT_DIR = gr.TUNING_SYNTH_ROOT / METHOD / TAG
+DEFAULT_TAG = "seedfix"       # the default arm: plugin defaults (batch size 200), seed fix on
 
 log = logging.getLogger("generate_ctgan_seedfix")
 log.setLevel(logging.INFO)
@@ -112,7 +118,17 @@ def main() -> int:
                         help="re-fit even when a seed CSV already exists")
     parser.add_argument("--allow-cpu", action="store_true",
                         help="run on cpu (NOT comparable to the existing cuda runs)")
+    parser.add_argument("--batch-size", type=int, default=None,
+                        help="tuning arm: GAN batch size (default: the plugin's own, 200). "
+                             "Needs an explicit --tag")
+    parser.add_argument("--tag", default=DEFAULT_TAG,
+                        help=f"names the arm; runs go to synthetic_data/tuning/ctgan/<tag>/ "
+                             f"(default: {DEFAULT_TAG})")
     args = parser.parse_args()
+    if args.batch_size is not None and args.tag == DEFAULT_TAG:
+        parser.error(f"--batch-size needs an explicit --tag other than {DEFAULT_TAG!r}, "
+                     f"so a tuning arm never lands in the default arm's folder")
+    out_dir = gr.TUNING_SYNTH_ROOT / METHOD / args.tag
 
     device = gr.device_for(METHOD)
     if device != "cuda" and not args.allow_cpu:
@@ -122,9 +138,10 @@ def main() -> int:
         return 1
 
     run_seeds = RUN_SEEDS[:args.runs]
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out_dir.mkdir(parents=True, exist_ok=True)
     log.info(f"=== generate_ctgan_seedfix: seeds={run_seeds}, device={device}, "
-             f"n_iter={gr.GAN_N_ITER} -> {OUT_DIR.relative_to(REPO_ROOT)} ===")
+             f"n_iter={gr.GAN_N_ITER}, batch_size={args.batch_size or 'plugin default'} "
+             f"-> {out_dir.relative_to(REPO_ROOT)} ===")
 
     train_df = gr.load_train_df()
     log.info(f"Loaded training split: {train_df.shape}")
@@ -141,7 +158,7 @@ def main() -> int:
 
     fitted = 0
     for run_idx, seed in enumerate(run_seeds):
-        path = OUT_DIR / f"seed{seed}.csv"
+        path = out_dir / f"seed{seed}.csv"
         log.info(f"  run {run_idx}/{len(run_seeds) - 1}, seed {seed}")
         if path.exists() and not args.regenerate:
             log.info(f"  cached at {path.relative_to(REPO_ROOT)}, skipping "
@@ -151,7 +168,8 @@ def main() -> int:
             set_all_seeds(seed)
             t0 = time.perf_counter()
             with forced_synthcity_seed(seed) as patched:
-                synthetic = gr.generate_synthcity(METHOD, train_df, seed, device)
+                synthetic = gr.generate_synthcity(METHOD, train_df, seed, device,
+                                                  batch_size=args.batch_size)
             wall = round(time.perf_counter() - t0, 2)
 
             synthetic = synthetic[train_df.columns.tolist()]
@@ -166,7 +184,7 @@ def main() -> int:
         except Exception:
             log.error(f"  seed {seed} FAILED:\n{traceback.format_exc()}")
 
-    log.info(f"=== Done: {fitted} run(s) generated in {OUT_DIR.relative_to(REPO_ROOT)}/ ===")
+    log.info(f"=== Done: {fitted} run(s) generated in {out_dir.relative_to(REPO_ROOT)}/ ===")
     return 0
 
 
