@@ -47,3 +47,9 @@ sdg/.dp2stage_fit_*/
 sdg/.dp2stage_stage1_*/
 # empty fcntl lock created by sdg/generate_smartnoise.py on every cost write
 evaluation/results/smartnoise/.generation_cost.lock
+
+# --- CTGAN seed-fix run logs (same policy as the run logs above) ---
+sdg/generate_ctgan_seedfix_log.txt
+benchmark_tapas/results/sample_size_sweep/counts_sweep_log_ctgan_seedfix.txt
+# pre-seed-fix copy of the eps-track figure, not used by any notebook
+benchmark_tapas/results/figures/supplementary/privacy_utility_eps_track_before.png
