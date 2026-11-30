@@ -1,0 +1,72 @@
+{
+  "mode": "seed_fix",
+  "device": "cpu",
+  "seeds": [
+    1,
+    2,
+    1
+  ],
+  "last_reseed_before_training": [
+    [
+      1,
+      "synthcity/plugins/core/models/gan.py:231",
+      "8509a2d383",
+      "d482b3c129"
+    ],
+    [
+      2,
+      "synthcity/plugins/core/models/gan.py:231",
+      "37b5648cf8",
+      "f5c3c35490"
+    ],
+    [
+      1,
+      "synthcity/plugins/core/models/gan.py:231",
+      "8509a2d383",
+      "d482b3c129"
+    ]
+  ],
+  "hash_match": {
+    "fit1_vs_fit2": {
+      "torch": false,
+      "numpy": false
+    },
+    "fit1_vs_fit3": {
+      "torch": true,
+      "numpy": true
+    }
+  },
+  "comparisons": {
+    "fit1_vs_fit2": {
+      "exactly_equal": false,
+      "rows_matching_fraction": 0.0,
+      "columns": {
+        "age": {
+          "mean_diff": 0.16081602099093706,
+          "std_diff": 0.06930607091326992
+        },
+        "education_num": {
+          "mean_diff": 0.030139685427357787,
+          "std_diff": -0.05318413102291035
+        },
+        "capital_gain": {
+          "mean_diff": -0.037655317614098,
+          "std_diff": -0.09054218240454749
+        },
+        "capital_loss": {
+          "mean_diff": 0.0030275675285698165,
+          "std_diff": 0.011357167261653284
+        },
+        "hours_per_week": {
+          "mean_diff": -0.03312360024808525,
+          "std_diff": -0.005180402628133587
+        }
+      }
+    },
+    "fit1_vs_fit3": {
+      "exactly_equal": true,
+      "rows_matching_fraction": 1.0,
+      "columns": {}
+    }
+  }
+}

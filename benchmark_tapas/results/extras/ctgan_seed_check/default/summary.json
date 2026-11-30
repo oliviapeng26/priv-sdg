@@ -1,0 +1,93 @@
+{
+  "mode": "default",
+  "device": "cpu",
+  "seeds": [
+    1,
+    2,
+    1
+  ],
+  "last_reseed_before_training": [
+    [
+      0,
+      "synthcity/plugins/core/models/gan.py:231",
+      "50996bb5fa",
+      "fdae030722"
+    ],
+    [
+      0,
+      "synthcity/plugins/core/models/gan.py:231",
+      "50996bb5fa",
+      "fdae030722"
+    ],
+    [
+      0,
+      "synthcity/plugins/core/models/gan.py:231",
+      "50996bb5fa",
+      "fdae030722"
+    ]
+  ],
+  "hash_match": {
+    "fit1_vs_fit2": {
+      "torch": true,
+      "numpy": true
+    },
+    "fit1_vs_fit3": {
+      "torch": true,
+      "numpy": true
+    }
+  },
+  "comparisons": {
+    "fit1_vs_fit2": {
+      "exactly_equal": false,
+      "rows_matching_fraction": 0.0,
+      "columns": {
+        "age": {
+          "mean_diff": 0.35750758887799244,
+          "std_diff": 0.0495066381421274
+        },
+        "education_num": {
+          "mean_diff": 0.1316896415671151,
+          "std_diff": -0.04513481666816674
+        },
+        "capital_gain": {
+          "mean_diff": -0.011482090231156969,
+          "std_diff": -0.026404706908199967
+        },
+        "capital_loss": {
+          "mean_diff": -0.005146782919055872,
+          "std_diff": -0.021719628771178084
+        },
+        "hours_per_week": {
+          "mean_diff": -0.07602908100559624,
+          "std_diff": -0.02873393688146267
+        }
+      }
+    },
+    "fit1_vs_fit3": {
+      "exactly_equal": false,
+      "rows_matching_fraction": 0.0,
+      "columns": {
+        "age": {
+          "mean_diff": 0.00013004982949449406,
+          "std_diff": -0.006240020710603478
+        },
+        "education_num": {
+          "mean_diff": -0.005069659306388363,
+          "std_diff": 0.00883194602653073
+        },
+        "capital_gain": {
+          "mean_diff": 0.0028704061821651604,
+          "std_diff": 0.01823721686038189
+        },
+        "capital_loss": {
+          "mean_diff": 0.0020159866024447234,
+          "std_diff": 0.016509493214772013
+        },
+        "hours_per_week": {
+          "mean_diff": 0.0012760883584057026,
+          "std_diff": -0.0061286972591908795
+        }
+      }
+    }
+  }
+}
