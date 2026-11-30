@@ -1,0 +1,73 @@
+2026-11-07 21:38:56,097 INFO Sampled fixed background of 499 records (seed=44)
+2026-11-07 21:38:56,098 INFO Using fixed target t at index 12435, alternate t' at index 1204
+2026-11-07 21:38:57,008 INFO === eps sweep privacy: eps=[1.0] at 1000/2500, device=cuda (torch.cuda.is_available()=True) ===
+2026-11-07 21:38:57,008 INFO     projected ~4.3 h per eps at 4.4 s/fit x 3500 fits -> ~4.3 h total
+2026-11-07 21:38:57,008 INFO === dpgan eps=1 tag=bg44-seedfix (num_train=1000, num_test=2500, plugin_kwargs={'n_iter': 50, 'device': 'cuda'}) ===
+2026-11-07 21:38:57,008 INFO     cache benchmark_tapas/cache/dpgan_eps1_bg44-seedfix   total fits = 3500
+2026-11-07 21:38:57,060 INFO Sampled fixed background of 499 records (seed=44)
+2026-11-07 21:38:57,060 INFO Using fixed target t at index 12435, alternate t' at index 1204
+2026-11-07 21:38:57,061 INFO     config {"method": "dpgan", "formal_epsilon": 1.0, "num_train": 1000, "num_test": 2500, "seed_base": 1000, "background_seed": 44, "background_sha256": "c662f1e76457ab195f3ace1902eb8761ce44440c0ca0569dc3f4939ecabb0c15", "target_selection": "explicit", "target_seed": null, "target_index": 12435, "alternate_index": 1204, "attack_seed": 45, "n_iter": 50, "tag": "bg44-seedfix", "seed_fix": true}
+2026-11-07 21:38:57,061 INFO Building new threat model for dpgan (no cache found)
+2026-11-07 21:38:57,061 INFO     seed_fix=True
+2026-11-07 21:38:57,061 INFO     resuming at fit 0 (next seed 1000), generator eps=1.0
+2026-11-07 21:39:01,061 INFO JAX version 0.6.2 available.
+2026-11-07 21:53:06,462 INFO     train pool 100/1000 saved  (100 fits in 14 min, 8.5 s/fit, 3400 fits left, ~8.0 h)
+2026-11-07 22:07:23,564 INFO     train pool 200/1000 saved  (200 fits in 28 min, 8.5 s/fit, 3300 fits left, ~7.8 h)
+2026-11-07 22:22:08,431 INFO     train pool 300/1000 saved  (300 fits in 43 min, 8.6 s/fit, 3200 fits left, ~7.7 h)
+2026-11-07 22:36:56,105 INFO     train pool 400/1000 saved  (400 fits in 58 min, 8.7 s/fit, 3100 fits left, ~7.5 h)
+2026-11-07 22:51:59,568 INFO     train pool 500/1000 saved  (500 fits in 73 min, 8.8 s/fit, 3000 fits left, ~7.3 h)
+2026-11-07 23:07:33,640 INFO     train pool 600/1000 saved  (600 fits in 89 min, 8.9 s/fit, 2900 fits left, ~7.1 h)
+2026-11-07 23:23:11,587 INFO     train pool 700/1000 saved  (700 fits in 104 min, 8.9 s/fit, 2800 fits left, ~6.9 h)
+2026-11-07 23:38:13,268 INFO     train pool 800/1000 saved  (800 fits in 119 min, 8.9 s/fit, 2700 fits left, ~6.7 h)
+2026-11-07 23:53:24,464 INFO     train pool 900/1000 saved  (900 fits in 134 min, 9.0 s/fit, 2600 fits left, ~6.5 h)
+2026-11-08 00:08:36,031 INFO     train pool 1000/1000 saved  (1000 fits in 150 min, 9.0 s/fit, 2500 fits left, ~6.2 h)
+2026-11-08 00:24:25,421 INFO     test pool 100/2500 saved  (1100 fits in 165 min, 9.0 s/fit, 2400 fits left, ~6.0 h)
+2026-11-08 00:40:05,480 INFO     test pool 200/2500 saved  (1200 fits in 181 min, 9.1 s/fit, 2300 fits left, ~5.8 h)
+2026-11-08 00:55:17,101 INFO     test pool 300/2500 saved  (1300 fits in 196 min, 9.1 s/fit, 2200 fits left, ~5.5 h)
+2026-11-08 01:10:07,083 INFO     test pool 400/2500 saved  (1400 fits in 211 min, 9.1 s/fit, 2100 fits left, ~5.3 h)
+2026-11-08 01:25:08,935 INFO     test pool 500/2500 saved  (1500 fits in 226 min, 9.0 s/fit, 2000 fits left, ~5.0 h)
+2026-11-08 01:40:39,199 INFO     test pool 600/2500 saved  (1600 fits in 242 min, 9.1 s/fit, 1900 fits left, ~4.8 h)
+2026-11-08 01:55:31,722 INFO     test pool 700/2500 saved  (1700 fits in 257 min, 9.1 s/fit, 1800 fits left, ~4.5 h)
+2026-11-08 02:10:56,519 INFO     test pool 800/2500 saved  (1800 fits in 272 min, 9.1 s/fit, 1700 fits left, ~4.3 h)
+2026-11-08 02:26:13,537 INFO     test pool 900/2500 saved  (1900 fits in 287 min, 9.1 s/fit, 1600 fits left, ~4.0 h)
+2026-11-08 02:40:47,429 INFO     test pool 1000/2500 saved  (2000 fits in 302 min, 9.1 s/fit, 1500 fits left, ~3.8 h)
+2026-11-08 02:55:43,327 INFO     test pool 1100/2500 saved  (2100 fits in 317 min, 9.1 s/fit, 1400 fits left, ~3.5 h)
+2026-11-08 03:10:29,212 INFO     test pool 1200/2500 saved  (2200 fits in 332 min, 9.0 s/fit, 1300 fits left, ~3.3 h)
+2026-11-08 03:25:29,824 INFO     test pool 1300/2500 saved  (2300 fits in 347 min, 9.0 s/fit, 1200 fits left, ~3.0 h)
+2026-11-08 03:40:24,570 INFO     test pool 1400/2500 saved  (2400 fits in 361 min, 9.0 s/fit, 1100 fits left, ~2.8 h)
+2026-11-08 03:55:32,321 INFO     test pool 1500/2500 saved  (2500 fits in 377 min, 9.0 s/fit, 1000 fits left, ~2.5 h)
+2026-11-08 04:10:15,299 INFO     test pool 1600/2500 saved  (2600 fits in 391 min, 9.0 s/fit, 900 fits left, ~2.3 h)
+2026-11-08 04:25:11,428 INFO     test pool 1700/2500 saved  (2700 fits in 406 min, 9.0 s/fit, 800 fits left, ~2.0 h)
+2026-11-08 04:40:13,392 INFO     test pool 1800/2500 saved  (2800 fits in 421 min, 9.0 s/fit, 700 fits left, ~1.8 h)
+2026-11-08 04:55:39,103 INFO     test pool 1900/2500 saved  (2900 fits in 437 min, 9.0 s/fit, 600 fits left, ~1.5 h)
+2026-11-08 05:10:36,586 INFO     test pool 2000/2500 saved  (3000 fits in 452 min, 9.0 s/fit, 500 fits left, ~1.3 h)
+2026-11-08 05:25:45,647 INFO     test pool 2100/2500 saved  (3100 fits in 467 min, 9.0 s/fit, 400 fits left, ~1.0 h)
+2026-11-08 05:40:06,131 INFO     test pool 2200/2500 saved  (3200 fits in 481 min, 9.0 s/fit, 300 fits left, ~0.8 h)
+2026-11-08 05:54:59,428 INFO     test pool 2300/2500 saved  (3300 fits in 496 min, 9.0 s/fit, 200 fits left, ~0.5 h)
+2026-11-08 06:09:33,576 INFO     test pool 2400/2500 saved  (3400 fits in 511 min, 9.0 s/fit, 100 fits left, ~0.3 h)
+2026-11-08 06:24:39,306 INFO     test pool 2500/2500 saved  (3500 fits in 526 min, 9.0 s/fit, 0 fits left, ~0.0 h)
+2026-11-08 06:24:39,306 INFO     pools: 1000 train / 2500 test  (+3500 new fits, 31542s)
+2026-11-08 06:24:40,924 INFO     guard train/D+: 500/500 distinct (100.0%)
+2026-11-08 06:24:41,712 INFO     guard train/D-: 500/500 distinct (100.0%)
+2026-11-08 06:24:44,064 INFO     guard test/D+: 1250/1250 distinct (100.0%)
+2026-11-08 06:24:46,372 INFO     guard test/D-: 1250/1250 distinct (100.0%)
+2026-11-08 06:24:54,035 INFO     exported 1000 train datasets (500,000 rows) -> synthetic_train.csv.gz [24.0 MB]
+2026-11-08 06:25:13,403 INFO     exported 2500 test datasets (1,250,000 rows) -> synthetic_test.csv.gz [60.0 MB]
+2026-11-08 06:25:13,437 INFO   [Groundhog] training on 1000 simulated datasets...
+2026-11-08 06:25:34,261 INFO   [Groundhog] testing on 2500 simulated datasets...
+2026-11-08 06:26:35,228 INFO   [Groundhog] done -- eps_low_95=0.000  auc=0.545  (81.1s, 1128.29 MB)
+2026-11-08 06:26:36,030 INFO   [ShadowModelling(RandomQueries)] training on 1000 simulated datasets...
+2026-11-08 06:31:52,612 INFO   [ShadowModelling(RandomQueries)] testing on 2500 simulated datasets...
+2026-11-08 06:57:18,270 INFO   [ShadowModelling(RandomQueries)] done -- eps_low_95=0.000  auc=0.522  (1841.85s, 22.37 MB)
+2026-11-08 06:57:19,109 INFO   [LocalNeighbourhood(L_2, 0.34518131876504865, accuracy)] training on 1000 simulated datasets...
+2026-11-08 06:57:22,134 INFO   [LocalNeighbourhood(L_2, 0.34518131876504865, accuracy)] testing on 2500 simulated datasets...
+2026-11-08 06:57:41,190 INFO   [LocalNeighbourhood(L_2, 0.34518131876504865, accuracy)] done -- eps_low_95=0.000  auc=0.500  (22.06s, 1.17 MB)
+2026-11-08 06:57:41,703 INFO   [ProbabilityEstimation(KernelDensity())] training on 1000 simulated datasets...
+2026-11-08 06:57:45,165 INFO   [ProbabilityEstimation(KernelDensity())] testing on 2500 simulated datasets...
+2026-11-08 06:58:05,165 INFO   [ProbabilityEstimation(KernelDensity())] done -- eps_low_95=0.000  auc=0.508  (21.15s, 1.02 MB)
+2026-11-08 06:58:07,864 INFO   [ClosestDistance(L_2, accuracy)] training on 1000 simulated datasets...
+2026-11-08 06:58:11,295 INFO   [ClosestDistance(L_2, accuracy)] testing on 2500 simulated datasets...
+2026-11-08 06:58:31,848 INFO   [ClosestDistance(L_2, accuracy)] done -- eps_low_95=0.000  auc=0.493  (21.63s, 1.16 MB)
+2026-11-08 06:58:35,062 INFO     wrote 12500 raw scores -> raw_scores_dpgan_eps1_bg44-seedfix.csv
+2026-11-08 06:58:35,063 INFO === eps=1 tag=bg44-seedfix done: worst-case eps_low_95=0.000 [0.000, 0.006] via Groundhog (9.31 h) ===
+2026-11-08 06:58:35,063 INFO === all done in 9.33 h ===
