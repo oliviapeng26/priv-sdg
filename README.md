@@ -4,6 +4,8 @@
 
 Olivia Peng, Clément L. Canonne, Kanchana Thilakarathna (The University of Sydney)
 
+Contact: Olivia Peng, open0051@uni.sydney.edu.au
+
 We benchmark statistical and neural synthetic data generators, with and without differential privacy (BN vs. AIM, CTGAN vs. DP-CTGAN), on the Adult Census dataset for fidelity, utility, and privacy measured by membership inference attacks (TAPAS). Generator family appears to matter more than DP status: DP yields modest privacy gains at a utility cost for the statistical family, but no measurable privacy benefit for the neural family despite a substantial utility loss. Along the way we traced an ε_eff spike in Synthcity's DPGAN to its seed handling (paper Appendix A.5).
 
 ## Repository structure
@@ -45,7 +47,7 @@ pip install --no-deps smartnoise-synth==1.0.8  # for AIM; see the note at the to
 
 Two generators/tools need their own environment:
 
-- **DP-CTGAN** (SmartNoise) needs the Opacus 0.x API, so it runs in a separate environment (`benchmark_tapas/audits/README_dpctgan.md`).
+- **DP-CTGAN** (SmartNoise) needs the Opacus 0.x API, so it runs in a separate environment (we used opacus 0.14.0, torch 1.13.1, smartnoise-synth 1.0.8; see `benchmark_tapas/audits/README_dpctgan.md`).
 - **alt_eff_eps** has its own `alt_eff_eps/requirements.txt` (separate venv, setup in that file).
 
 **Data.** Download `adult.data` from the [UCI repository](https://archive.ics.uci.edu/dataset/2/adult) into `data/`, then run `data_preprocessing.ipynb` to write `data/adult_{clean,train,test}.csv`.
@@ -84,18 +86,19 @@ Then run `evaluation/fidelity_utility_analysis.ipynb` and `benchmark_tapas/priva
 | Table 10 (sample-size sweep) | `benchmark_tapas/results/sample_size_sweep/` |
 | Tables 11–12 (Synthcity DPGAN investigation) | `benchmark_tapas/results/eps_sweep/dpgan/`, `alt_eff_eps/results/` |
 
-Per-audit commands, run order, caching and resume behaviour are in [benchmark_tapas/README.md](benchmark_tapas/README.md).
+More detail: [sdg/README.md](sdg/README.md) (generator configuration), [evaluation/README.md](evaluation/README.md) (metrics), [benchmark_tapas/README.md](benchmark_tapas/README.md) (audit commands, caching, resume), [docs/notes.md](docs/notes.md) (preprocessing, seeds, environment fixes, future work).
 
-**Seeding.** The CTGAN results in the paper come from the seed-fixed runs (`--seed-fix` / `--tag seedfix`), which write to the `tuning/ctgan/seedfix/` folders. These were then copied into the main `evaluation/results/` and `benchmark_tapas/results/sample_size_sweep/ctgan/` files. The pre-fix CTGAN results are in `archive/ctgan_pre_seedfix/`. AIM's noise comes from OpenDP's unseedable RNG, so AIM runs are not bit-reproducible.
+**Seeding.** The paper's CTGAN is the seed-fixed rerun (`--seed-fix` / `--tag seedfix`, paper Appendix A.5). Those commands write to the `tuning/ctgan/seedfix/` folders; the CTGAN entries in `evaluation/results/` and `benchmark_tapas/results/sample_size_sweep/ctgan/` hold the same seed-fixed results. The pre-fix CTGAN results are in `archive/ctgan_pre_seedfix/`. AIM's noise comes from OpenDP's unseedable RNG, so AIM runs are not bit-reproducible.
 
 ## Citation
 
 ```bibtex
-@inproceedings{peng2026dpvsempirical,
-  title     = {Differential Privacy vs. Empirical Privacy: Benchmarking Tabular Synthetic Data Generators},
-  author    = {Peng, Olivia and Canonne, Cl{\'e}ment L. and Thilakarathna, Kanchana},
-  booktitle = {NeurIPS 2026 Workshop: Beyond Private Training: The New Landscape of AI Privacy (InfPriv 2026)},
-  year      = {2026},
-  url       = {https://openreview.net/forum?id=JrcvSDh0zL}
+@inproceedings{
+peng2026differential,
+title={Differential Privacy vs. Empirical Privacy: Benchmarking Tabular Synthetic Data Generators},
+author={Olivia Peng and Clement Louis Canonne and Kanchana Thilakarathna},
+booktitle={Beyond Private Training: The New Landscape of AI Privacy},
+year={2026},
+url={https://openreview.net/forum?id=JrcvSDh0zL}
 }
 ```
