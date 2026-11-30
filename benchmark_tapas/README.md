@@ -9,10 +9,10 @@ the same 5-attack battery), so any difference between them is the generator's.
 |---|---|---|---|---|
 | bayesian_network | statistical | no | Synthcity | main results |
 | aim | statistical | ε = 1.0, δ = 1e-9 | SmartNoise | main results |
-| ctgan | neural | no | Synthcity | main results |
+| ctgan | neural | no | Synthcity | main results (seed-fixed rerun, `--seed-fix`) |
 | dpctgan | neural | ε = 1.0 (a stopping rule, σ = 5) | SmartNoise | main results |
-| privbayes | statistical | ε = 1.0 | Synthcity | under investigation (paper App. A.3) |
-| dpgan | neural | ε = 1.0 | Synthcity | under investigation, ε_eff spike at ε = 1.0 |
+| privbayes | statistical | ε = 1.0 | Synthcity | not in the main results (utility in paper Table 16) |
+| dpgan | neural | ε = 1.0 | Synthcity | replaced by DP-CTGAN; ε_eff spike traced to a seed reset (paper App. A.5) |
 
 Both Synthcity GANs are capped at `n_iter=50` (`tuning/convergence_check.py`). BN vs PrivBayes is
 not a clean DP ablation: different encoders, and PrivBayes redraws its DAG every fit.
@@ -25,7 +25,7 @@ tapas_wrappers/          TAPAS Generator wrappers for the SmartNoise generators 
 audits/                  every script that runs a TAPAS audit (table below)
 eps_sweep_pipeline/      DPGAN ε sweep: eps_sweep_{sigma_check,generate,evaluate,aggregate}.py
 diagnostics/             DPGAN ε = 1.0 spike diagnosis, components [0]–[6] (table below), disentangle run
-tuning/                  convergence_check.py (picks n_iter, paper Table 4), probe_fit_time.py
+tuning/                  convergence_check.py (picks n_iter, paper Table 9), probe_fit_time.py
 privacy_analysis.ipynb   all tables and figures; see its first cell for the paper map
 results/                 outputs, by experiment (below)
 cache/                   memoised threat models, gitignored
@@ -42,6 +42,8 @@ Wrapper file names (`aim_generator`, `dpctgan_generator`) are kept as-is: threat
 | Privacy at ε = 0.1, 1, 10, 100 at 1000/2500 | `results/eps_sweep/{dpgan,aim,dp_ctgan}/eps{e}/` | DPGAN: `audits/run_dpgan_eps_sweep.py`. AIM and DP-CTGAN: same scripts as above with `--epsilon` |
 | DP-CTGAN epoch cap 300 / 500 / 750 / 1000 at ε = 100 | `results/extras/dp_ctgan_epoch_cap/` (cap 300 = `eps_sweep/dp_ctgan/eps100`) | `audits/run_dpctgan_audit.py --epoch-cap` |
 | DPGAN ε = 1.0 spike diagnosis | `results/extras/dpgan_spike_diagnosis/` | `diagnostics/`, components below |
+| DPGAN seed-fixed ε sweep and ε = 1 replicates (paper Table 11) | `results/eps_sweep/dpgan/eps{e}_seedfix/`, `eps1_{seedbase10000,tseed44,bg44}-seedfix/` | `audits/run_dpgan_eps_sweep.py` |
+| CTGAN seed check, seed-fixed CTGAN and its batch-size arms (paper Tables 7, 8, 10) | `results/extras/ctgan_seed_check/`, `results/tuning/ctgan/{seedfix,bs100-seedfix,bs50-seedfix}/` | `diagnostics/check_ctgan_seed.py`, `audits/run_synthcity_sample_size_sweep.py --seed-fix` |
 
 ε = 1 is not duplicated in `eps_sweep/`: it is the 1000/2500 stage of `sample_size_sweep/`, and
 `privacy_analysis.ipynb` stitches the two together. AIM ε = 100 was not run (about 12 h of
@@ -51,6 +53,10 @@ Per-script detail: `audits/README_aim.md`, `audits/README_dpctgan.md`. DP-CTGAN 
 API, so it runs in the workstation's separate environment.
 
 ### DPGAN ε = 1.0 spike: the diagnosis components
+
+**Resolved (paper Appendix A.5).** Synthcity resets the seed to 0 before training, so every audit fit at a
+given ε shared one random state. With a fresh seed per fit (`--seed-fix`) the ε_eff lower bound is 0 at every
+ε. The components below are the investigation that came before that finding, kept as a record.
 
 Each script's docstring states the question it answers and what it found. Run in order; only [6] and
 [7] need a GPU. Everything else reads the exported pools and finishes in minutes on a laptop.
