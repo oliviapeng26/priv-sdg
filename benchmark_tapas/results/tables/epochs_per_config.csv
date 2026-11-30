@@ -1,0 +1,17 @@
+config,dataset,n,batch_size,sigma,trained_epochs,len_epsilon_list,eps_spent,steps_per_epoch,total_steps,total_privacy_steps,stop_reason,source
+DP-CTGAN default,full,21523,500,5.0,23,24,1.003794,43,989,1978,eps exhausted,logged; accountant agrees
+DP-CTGAN default,500-row,500,500,5.0,2,3,1.473458,1,2,4,eps exhausted,logged; accountant agrees
+DP-CTGAN B=250,full,21523,250,5.0,47,48,1.009728,86,4042,8084,eps exhausted,logged; accountant agrees
+DP-CTGAN B=250,500-row,500,250,5.0,2,3,1.076184,2,4,8,eps exhausted,logged; accountant agrees
+DP-CTGAN B=100,full,21523,100,5.0,117,118,1.00405,215,25155,50310,eps exhausted,logged; accountant agrees
+DP-CTGAN B=100,500-row,500,100,5.0,5,6,1.055232,5,25,50,eps exhausted,logged; accountant agrees
+DP-CTGAN sigma=17.8,full,21523,500,17.7823,300,300,1.0,43,12900,25800,hit 300-epoch cap,logged; accountant agrees
+DP-CTGAN sigma=17.8,500-row,500,500,17.7823,13,14,1.015523,1,13,26,eps exhausted,accountant only (not in committed logs)
+DP-CTGAN sigma=86.6,full,21523,500,86.5993,300,300,0.21705,43,12900,25800,hit 300-epoch cap,accountant only (not in committed logs)
+DP-CTGAN sigma=86.6,500-row,500,500,86.5993,300,300,1.0,1,300,600,hit 300-epoch cap,logged; accountant agrees
+CTGAN B=200,full,21523,200,,50,,,108,5400,,fixed n_iter=50 (no accounting),config.py:115 CTGAN_N_ITER=50
+CTGAN B=200,500-row,500,200,,50,,,3,150,,fixed n_iter=50 (no accounting),config.py:115 CTGAN_N_ITER=50
+CTGAN B=100,full,21523,100,,50,,,216,10800,,fixed n_iter=50 (no accounting),config.py:115 CTGAN_N_ITER=50
+CTGAN B=100,500-row,500,100,,50,,,5,250,,fixed n_iter=50 (no accounting),config.py:115 CTGAN_N_ITER=50
+CTGAN B=50,full,21523,50,,50,,,431,21550,,fixed n_iter=50 (no accounting),config.py:115 CTGAN_N_ITER=50
+CTGAN B=50,500-row,500,50,,50,,,10,500,,fixed n_iter=50 (no accounting),config.py:115 CTGAN_N_ITER=50
