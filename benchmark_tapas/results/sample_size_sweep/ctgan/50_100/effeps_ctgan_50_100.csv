@@ -1,6 +1,6 @@
-attack,num_train,num_test,wall_time_s,peak_memory_mb,auc,mia_advantage,privacy_gain,tp,fp,eff_epsilon_pointwise,eff_epsilon_pointwise_is_inf,eps_low_90,eps_high_90,eps_low_95,eps_high_95,eps_low_99,eps_high_99,method,dp,kind,formal_epsilon
-Groundhog,50,100,1.59,45.24,0.5558,0.0,1.0,0.64,0.64,0.6931471805599453,False,0.0,0.16627082077944072,0.0,0.18947100820675164,0.0,0.23947975464422774,ctgan,False,neural,
-ShadowModelling(RandomQueries),50,100,39.62,1.06,0.49520000000000003,0.0,1.0,0.48,0.48,0.6931471805599453,False,0.0,0.13052061226095513,0.0,0.14987242752073465,0.0,0.19321315766031114,ctgan,False,neural,
-"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",50,100,0.43,1.1,0.4776,0.0,1.0,0.0,0.0,0.0,False,0.0,0.08578789428171946,0.0,0.10190759615521093,0.0,0.13933638481646463,ctgan,False,neural,
-ProbabilityEstimation(KernelDensity()),50,100,0.47,0.94,0.4308,0.019999999999999907,0.9800000000000001,0.94,0.92,0.4054651081081641,False,0.0,0.07995106827099328,0.0,0.0978806432852692,0.0,0.13759087114423005,ctgan,False,neural,
-"ClosestDistance(L_2, accuracy)",50,100,0.45,1.08,0.46759999999999996,0.0,1.0,0.0,0.0,0.25131442828090633,False,0.0,0.08518508932966586,0.0,0.10160810134076174,0.0,0.13927678647793845,ctgan,False,neural,
+attack,num_train,num_test,wall_time_s,peak_memory_mb,auc,mia_advantage,privacy_gain,tp,fp,eff_epsilon_pointwise,eff_epsilon_pointwise_is_inf,eps_low_90,eps_high_90,eps_low_95,eps_high_95,eps_low_99,eps_high_99,method,dp,kind,formal_epsilon,tag,batch_size,seed_fix
+Groundhog,50,100,2.33,45.32,0.5136,0.0,1.0,0.48,0.48,0.587786664902119,False,0.0,0.17150484183811332,0.0,0.1931984662622443,0.0,0.24116566997793598,ctgan,False,neural,,seedfix,,True
+ShadowModelling(RandomQueries),50,100,62.38,1.03,0.4814,0.09999999999999998,0.9,0.44,0.34,0.2578291093020997,False,0.0,0.1252865912022824,0.0,0.14614496946524194,0.0,0.19152724232660298,ctgan,False,neural,,seedfix,,True
+"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",50,100,0.72,1.09,0.5010000000000001,0.0,1.0,0.12,0.12,0.0,False,0.0,0.08578789428171946,0.0,0.10190759615521093,0.0,0.13933638481646463,ctgan,False,neural,,seedfix,,True
+ProbabilityEstimation(KernelDensity()),50,100,0.89,0.94,0.554,0.09999999999999998,0.9,0.3,0.2,0.8754687373538999,False,0.0,0.08518508932966586,0.0,0.10160810134076174,0.0,0.13927678647793845,ctgan,False,neural,,seedfix,,True
+"ClosestDistance(L_2, accuracy)",50,100,0.7,1.08,0.5072,0.0,1.0,0.24,0.24,0.3184537311185343,False,0.0,0.15701462636076716,0.0,0.1819320099984132,0.0,0.23480233789736027,ctgan,False,neural,,seedfix,,True
