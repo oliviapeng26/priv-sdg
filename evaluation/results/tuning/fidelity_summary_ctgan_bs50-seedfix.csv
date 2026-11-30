@@ -1,0 +1,2 @@
+method,tag,n_runs,KSComplement_mean,KSComplement_std,TVComplement_mean,TVComplement_std,CorrelationSimilarity_mean,CorrelationSimilarity_std,ContingencySimilarity_mean,ContingencySimilarity_std
+ctgan,bs50-seedfix,5,0.7107373507410676,0.019024504310156773,0.8730520838173117,0.02573763300800898,0.9799892801147468,0.003367916327526069,0.7716678503395038,0.049277768134677574

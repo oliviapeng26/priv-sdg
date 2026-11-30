@@ -1,0 +1,2501 @@
+generator,attack,target_id,ground_truth,raw_score,binary_prediction,threshold
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.59,1,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.41,0,0.5
+ctgan,Groundhog,12435,1,0.34,0,0.5
+ctgan,Groundhog,12435,0,0.52,1,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.66,1,0.5
+ctgan,Groundhog,12435,0,0.56,1,0.5
+ctgan,Groundhog,12435,1,0.41,0,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.36,0,0.5
+ctgan,Groundhog,12435,0,0.47,0,0.5
+ctgan,Groundhog,12435,1,0.45,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.52,1,0.5
+ctgan,Groundhog,12435,1,0.45,0,0.5
+ctgan,Groundhog,12435,0,0.58,1,0.5
+ctgan,Groundhog,12435,1,0.31,0,0.5
+ctgan,Groundhog,12435,0,0.54,1,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.35,0,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.56,1,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.57,1,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.58,1,0.5
+ctgan,Groundhog,12435,0,0.58,1,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.62,1,0.5
+ctgan,Groundhog,12435,0,0.55,1,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.43,0,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.47,0,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.59,1,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.48,0,0.5
+ctgan,Groundhog,12435,1,0.54,1,0.5
+ctgan,Groundhog,12435,0,0.39,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.56,1,0.5
+ctgan,Groundhog,12435,1,0.61,1,0.5
+ctgan,Groundhog,12435,0,0.47,0,0.5
+ctgan,Groundhog,12435,1,0.56,1,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.58,1,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.43,0,0.5
+ctgan,Groundhog,12435,1,0.54,1,0.5
+ctgan,Groundhog,12435,0,0.52,1,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.59,1,0.5
+ctgan,Groundhog,12435,1,0.54,1,0.5
+ctgan,Groundhog,12435,0,0.47,0,0.5
+ctgan,Groundhog,12435,1,0.44,0,0.5
+ctgan,Groundhog,12435,0,0.42,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.4,0,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.45,0,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.4,0,0.5
+ctgan,Groundhog,12435,1,0.56,1,0.5
+ctgan,Groundhog,12435,0,0.36,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.58,1,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.55,1,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.42,0,0.5
+ctgan,Groundhog,12435,1,0.54,1,0.5
+ctgan,Groundhog,12435,0,0.65,1,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.65,1,0.5
+ctgan,Groundhog,12435,0,0.42,0,0.5
+ctgan,Groundhog,12435,1,0.45,0,0.5
+ctgan,Groundhog,12435,0,0.45,0,0.5
+ctgan,Groundhog,12435,1,0.46,0,0.5
+ctgan,Groundhog,12435,0,0.35,0,0.5
+ctgan,Groundhog,12435,1,0.43,0,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.35,0,0.5
+ctgan,Groundhog,12435,1,0.42,0,0.5
+ctgan,Groundhog,12435,0,0.52,1,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.57,1,0.5
+ctgan,Groundhog,12435,1,0.38,0,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.54,1,0.5
+ctgan,Groundhog,12435,1,0.59,1,0.5
+ctgan,Groundhog,12435,0,0.48,0,0.5
+ctgan,Groundhog,12435,1,0.55,1,0.5
+ctgan,Groundhog,12435,0,0.38,0,0.5
+ctgan,Groundhog,12435,1,0.42,0,0.5
+ctgan,Groundhog,12435,0,0.42,0,0.5
+ctgan,Groundhog,12435,1,0.41,0,0.5
+ctgan,Groundhog,12435,0,0.38,0,0.5
+ctgan,Groundhog,12435,1,0.46,0,0.5
+ctgan,Groundhog,12435,0,0.57,1,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.33,0,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.32,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.48,0,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.4,0,0.5
+ctgan,Groundhog,12435,0,0.56,1,0.5
+ctgan,Groundhog,12435,1,0.7,1,0.5
+ctgan,Groundhog,12435,0,0.61,1,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.56,1,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.48,0,0.5
+ctgan,Groundhog,12435,1,0.62,1,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.45,0,0.5
+ctgan,Groundhog,12435,0,0.35,0,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.44,0,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.4,0,0.5
+ctgan,Groundhog,12435,1,0.36,0,0.5
+ctgan,Groundhog,12435,0,0.44,0,0.5
+ctgan,Groundhog,12435,1,0.44,0,0.5
+ctgan,Groundhog,12435,0,0.41,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.61,1,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.54,1,0.5
+ctgan,Groundhog,12435,1,0.41,0,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.39,0,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.45,0,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.4,0,0.5
+ctgan,Groundhog,12435,1,0.57,1,0.5
+ctgan,Groundhog,12435,0,0.48,0,0.5
+ctgan,Groundhog,12435,1,0.46,0,0.5
+ctgan,Groundhog,12435,0,0.42,0,0.5
+ctgan,Groundhog,12435,1,0.61,1,0.5
+ctgan,Groundhog,12435,0,0.54,1,0.5
+ctgan,Groundhog,12435,1,0.41,0,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.55,1,0.5
+ctgan,Groundhog,12435,1,0.56,1,0.5
+ctgan,Groundhog,12435,0,0.64,1,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.56,1,0.5
+ctgan,Groundhog,12435,1,0.55,1,0.5
+ctgan,Groundhog,12435,0,0.34,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.46,0,0.5
+ctgan,Groundhog,12435,0,0.58,1,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.52,1,0.5
+ctgan,Groundhog,12435,1,0.46,0,0.5
+ctgan,Groundhog,12435,0,0.38,0,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.44,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.42,0,0.5
+ctgan,Groundhog,12435,1,0.44,0,0.5
+ctgan,Groundhog,12435,0,0.45,0,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.47,0,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.57,1,0.5
+ctgan,Groundhog,12435,0,0.38,0,0.5
+ctgan,Groundhog,12435,1,0.41,0,0.5
+ctgan,Groundhog,12435,0,0.55,1,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.43,0,0.5
+ctgan,Groundhog,12435,1,0.56,1,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.55,1,0.5
+ctgan,Groundhog,12435,0,0.41,0,0.5
+ctgan,Groundhog,12435,1,0.57,1,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.59,1,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.54,1,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.55,1,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.45,0,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.57,1,0.5
+ctgan,Groundhog,12435,1,0.58,1,0.5
+ctgan,Groundhog,12435,0,0.65,1,0.5
+ctgan,Groundhog,12435,1,0.41,0,0.5
+ctgan,Groundhog,12435,0,0.42,0,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.45,0,0.5
+ctgan,Groundhog,12435,0,0.56,1,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.55,1,0.5
+ctgan,Groundhog,12435,1,0.58,1,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.65,1,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.6,1,0.5
+ctgan,Groundhog,12435,0,0.52,1,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.43,0,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.42,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.46,0,0.5
+ctgan,Groundhog,12435,0,0.6,1,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.65,1,0.5
+ctgan,Groundhog,12435,1,0.4,0,0.5
+ctgan,Groundhog,12435,0,0.47,0,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.54,1,0.5
+ctgan,Groundhog,12435,0,0.58,1,0.5
+ctgan,Groundhog,12435,1,0.4,0,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.45,0,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.52,1,0.5
+ctgan,Groundhog,12435,1,0.45,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.41,0,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.37,0,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.4,0,0.5
+ctgan,Groundhog,12435,1,0.38,0,0.5
+ctgan,Groundhog,12435,0,0.56,1,0.5
+ctgan,Groundhog,12435,1,0.41,0,0.5
+ctgan,Groundhog,12435,0,0.62,1,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.62,1,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.44,0,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.42,0,0.5
+ctgan,Groundhog,12435,1,0.55,1,0.5
+ctgan,Groundhog,12435,0,0.56,1,0.5
+ctgan,Groundhog,12435,1,0.56,1,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.57,1,0.5
+ctgan,Groundhog,12435,1,0.38,0,0.5
+ctgan,Groundhog,12435,0,0.43,0,0.5
+ctgan,Groundhog,12435,1,0.35,0,0.5
+ctgan,Groundhog,12435,0,0.52,1,0.5
+ctgan,Groundhog,12435,1,0.57,1,0.5
+ctgan,Groundhog,12435,0,0.45,0,0.5
+ctgan,Groundhog,12435,1,0.43,0,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.57,1,0.5
+ctgan,Groundhog,12435,0,0.45,0,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.56,1,0.5
+ctgan,Groundhog,12435,1,0.46,0,0.5
+ctgan,Groundhog,12435,0,0.39,0,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.59,1,0.5
+ctgan,Groundhog,12435,1,0.42,0,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.57,1,0.5
+ctgan,Groundhog,12435,1,0.64,1,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.41,0,0.5
+ctgan,Groundhog,12435,1,0.44,0,0.5
+ctgan,Groundhog,12435,0,0.4,0,0.5
+ctgan,Groundhog,12435,1,0.57,1,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.44,0,0.5
+ctgan,Groundhog,12435,0,0.6,1,0.5
+ctgan,Groundhog,12435,1,0.57,1,0.5
+ctgan,Groundhog,12435,0,0.39,0,0.5
+ctgan,Groundhog,12435,1,0.42,0,0.5
+ctgan,Groundhog,12435,0,0.47,0,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.41,0,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.47,0,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.48,0,0.5
+ctgan,Groundhog,12435,1,0.37,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.37,0,0.5
+ctgan,Groundhog,12435,0,0.39,0,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.62,1,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.55,1,0.5
+ctgan,Groundhog,12435,1,0.42,0,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.43,0,0.5
+ctgan,Groundhog,12435,0,0.43,0,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.48,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.42,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.31,0,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.55,1,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.42,0,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.43,0,0.5
+ctgan,Groundhog,12435,1,0.57,1,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.4,0,0.5
+ctgan,Groundhog,12435,0,0.45,0,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.42,0,0.5
+ctgan,Groundhog,12435,1,0.54,1,0.5
+ctgan,Groundhog,12435,0,0.48,0,0.5
+ctgan,Groundhog,12435,1,0.59,1,0.5
+ctgan,Groundhog,12435,0,0.56,1,0.5
+ctgan,Groundhog,12435,1,0.39,0,0.5
+ctgan,Groundhog,12435,0,0.45,0,0.5
+ctgan,Groundhog,12435,1,0.56,1,0.5
+ctgan,Groundhog,12435,0,0.44,0,0.5
+ctgan,Groundhog,12435,1,0.61,1,0.5
+ctgan,Groundhog,12435,0,0.6,1,0.5
+ctgan,Groundhog,12435,1,0.43,0,0.5
+ctgan,Groundhog,12435,0,0.63,1,0.5
+ctgan,Groundhog,12435,1,0.39,0,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.59,1,0.5
+ctgan,Groundhog,12435,0,0.58,1,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.56,1,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.54,1,0.5
+ctgan,Groundhog,12435,1,0.41,0,0.5
+ctgan,Groundhog,12435,0,0.48,0,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.43,0,0.5
+ctgan,Groundhog,12435,1,0.46,0,0.5
+ctgan,Groundhog,12435,0,0.48,0,0.5
+ctgan,Groundhog,12435,1,0.5,0,0.5
+ctgan,Groundhog,12435,0,0.58,1,0.5
+ctgan,Groundhog,12435,1,0.39,0,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.46,0,0.5
+ctgan,Groundhog,12435,0,0.55,1,0.5
+ctgan,Groundhog,12435,1,0.45,0,0.5
+ctgan,Groundhog,12435,0,0.54,1,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.52,1,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.56,1,0.5
+ctgan,Groundhog,12435,0,0.45,0,0.5
+ctgan,Groundhog,12435,1,0.39,0,0.5
+ctgan,Groundhog,12435,0,0.47,0,0.5
+ctgan,Groundhog,12435,1,0.41,0,0.5
+ctgan,Groundhog,12435,0,0.43,0,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.41,0,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.56,1,0.5
+ctgan,Groundhog,12435,0,0.43,0,0.5
+ctgan,Groundhog,12435,1,0.43,0,0.5
+ctgan,Groundhog,12435,0,0.44,0,0.5
+ctgan,Groundhog,12435,1,0.44,0,0.5
+ctgan,Groundhog,12435,0,0.57,1,0.5
+ctgan,Groundhog,12435,1,0.38,0,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.41,0,0.5
+ctgan,Groundhog,12435,0,0.56,1,0.5
+ctgan,Groundhog,12435,1,0.56,1,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.37,0,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.41,0,0.5
+ctgan,Groundhog,12435,0,0.57,1,0.5
+ctgan,Groundhog,12435,1,0.36,0,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.54,1,0.5
+ctgan,Groundhog,12435,0,0.53,1,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.41,0,0.5
+ctgan,Groundhog,12435,0,0.55,1,0.5
+ctgan,Groundhog,12435,1,0.57,1,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.39,0,0.5
+ctgan,Groundhog,12435,1,0.42,0,0.5
+ctgan,Groundhog,12435,0,0.39,0,0.5
+ctgan,Groundhog,12435,1,0.45,0,0.5
+ctgan,Groundhog,12435,0,0.6,1,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.44,0,0.5
+ctgan,Groundhog,12435,1,0.47,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.55,1,0.5
+ctgan,Groundhog,12435,0,0.55,1,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.51,1,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.48,0,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.44,0,0.5
+ctgan,Groundhog,12435,1,0.49,0,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.48,0,0.5
+ctgan,Groundhog,12435,0,0.55,1,0.5
+ctgan,Groundhog,12435,1,0.55,1,0.5
+ctgan,Groundhog,12435,0,0.47,0,0.5
+ctgan,Groundhog,12435,1,0.58,1,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.6,1,0.5
+ctgan,Groundhog,12435,0,0.47,0,0.5
+ctgan,Groundhog,12435,1,0.51,1,0.5
+ctgan,Groundhog,12435,0,0.49,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.43,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.53,1,0.5
+ctgan,Groundhog,12435,0,0.5,0,0.5
+ctgan,Groundhog,12435,1,0.55,1,0.5
+ctgan,Groundhog,12435,0,0.55,1,0.5
+ctgan,Groundhog,12435,1,0.6,1,0.5
+ctgan,Groundhog,12435,0,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.72,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.66,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.78,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.26,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.34,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.34,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.4,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.48,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.42,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.62,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.53,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.44,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.64,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.58,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.56,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.35,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.66,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.29,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.38,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.36,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.66,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.62,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.58,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.68,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.48,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.24,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.54,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.22,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.8,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.36,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.72,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.68,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.44,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.36,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.56,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.7,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.64,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.56,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.44,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.29,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.36,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.48,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.68,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.53,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.67,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.25,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.37,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.25,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.32,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.62,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.38,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.28,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.76,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.48,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.54,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.34,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.48,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.32,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.45,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.64,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.53,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.44,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.44,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.43,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.53,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.42,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.4,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.53,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.55,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.61,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.22,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.35,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.56,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.34,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.73,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.64,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.66,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.67,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.3,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.7,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.16,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.66,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.28,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.37,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.16,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.28,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.51,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.6,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.55,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.29,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.58,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.43,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.79,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.55,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.51,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.6,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.61,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.68,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.56,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.77,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.24,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.61,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.38,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.32,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.55,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.65,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.61,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.61,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.76,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.28,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.3,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.4,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.61,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.67,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.2,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.6,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.36,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.3,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.45,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.69,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.36,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.31,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.29,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.54,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.45,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.71,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.31,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.37,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.42,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.45,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.6,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.48,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.64,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.51,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.62,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.37,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.6,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.34,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.38,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.45,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.71,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.35,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.66,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.38,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.32,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.42,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.43,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.2,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.67,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.79,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.33,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.58,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.58,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.29,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.32,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.56,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.74,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.3,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.38,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.42,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.45,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.36,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.62,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.67,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.74,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.29,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.47,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.51,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.6,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.56,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.65,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.82,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.19,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.68,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.55,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.65,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.75,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.48,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.55,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.58,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.6,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.6,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.44,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.42,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.55,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.55,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.42,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.56,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.68,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.42,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.48,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.76,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.58,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.31,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.69,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.43,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.65,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.47,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.66,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.51,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.48,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.47,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.43,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.32,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.42,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.71,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.48,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.47,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.43,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.53,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.43,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.26,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.51,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.47,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.38,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.3,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.65,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.34,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.7,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.82,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.47,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.58,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.4,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.32,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.73,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.31,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.19,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.61,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.38,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.69,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.62,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.6,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.53,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.54,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.56,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.33,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.45,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.76,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.4,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.44,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.51,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.55,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.26,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.64,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.24,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.54,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.64,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.66,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.22,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.45,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.47,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.53,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.35,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.48,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.25,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.35,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.35,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.4,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.81,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.36,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.74,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.75,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.54,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.42,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.45,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.34,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.38,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.61,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.72,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.55,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.37,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.28,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.38,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.55,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.61,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.8,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.75,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.67,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.74,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.71,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.29,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.42,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.32,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.44,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.31,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.53,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.35,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.4,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.7,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.24,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.71,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.58,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.58,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.67,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.26,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.67,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.6,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.69,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.35,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.6,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.36,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.37,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.41,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.35,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.54,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.2,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.74,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.84,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.47,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.53,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.71,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.31,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.22,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.7,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.73,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.72,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.44,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.56,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.75,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.71,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.62,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.44,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.74,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.35,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.29,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.62,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.51,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.72,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.37,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.63,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.5,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.32,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.43,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.32,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.37,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.25,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.53,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.39,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.47,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.21,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.74,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.57,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.67,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.31,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.33,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.69,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.6,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.66,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.49,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.47,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.28,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.45,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.55,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.56,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.65,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.68,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.51,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.46,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.35,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.65,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.59,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.68,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.51,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.34,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.75,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.52,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.66,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.37,0,0.5
+ctgan,ShadowModelling(RandomQueries),12435,1,0.66,1,0.5
+ctgan,ShadowModelling(RandomQueries),12435,0,0.38,0,0.5
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.054,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.006,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.008,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.01,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.016,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.008,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.008,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.006,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.01,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.014,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.038,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.008,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.012,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.006,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.006,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.006,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.006,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.018,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.004,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.008,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.006,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.002,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.006,1,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,1,0.0,0,0.002
+ctgan,"LocalNeighbourhood(L_2, 0.250411558405805, accuracy)",12435,0,0.002,1,0.002
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.36258237456012,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.11141202876169,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.94516505970387,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.83358240574643,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.49113321452815,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.73138977064612,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.46250033079654,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.74016975079493,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.77469262622122,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.27221829489415,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.60543786329308,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-82.86828895890977,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-86.66944843921813,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.86949095075383,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.79436823694971,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.2887630393363,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.95346280447966,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.35025466509575,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.1506468501218,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.38861470742158,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.07990628275543,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.36431449836965,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.06111099154202,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.73520552167129,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.8747709477696,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.14827352547455,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.67656245116078,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.57309186338584,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.45009749031495,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.93863115244974,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.24036256111921,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.06490636896831,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.31307030640963,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.24999758693153,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.97319439699349,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.61826830707264,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.88932201329155,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.9025140770239,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.179114769146,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.19635641094969,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.98303035064191,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.53671496941884,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.11781111796999,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.38151453672482,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-86.37788304589924,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.42487118231445,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.49936644139441,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.36861753172117,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.61294288954531,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.25367944368688,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.38848573849855,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.7171865152593,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.26827513789858,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.1445875480027,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.22390685895824,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.02888375885448,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.01988559095156,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.15904897363443,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.97707933511938,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.52454430181375,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.15283573261561,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.82393530492445,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.96237815350091,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.77107797576323,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-86.22875205217116,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.75812261850172,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.82440136496206,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.31442344241765,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.74287580377246,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.10758573259912,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.85570260832706,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.22055736840397,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.21331676472992,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.21244163622148,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.70495095259113,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.23360841506852,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-87.08961593792138,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.14220865330276,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.03039067704584,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.97812895201312,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.530999260565,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.92901848915976,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.04259189152269,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.95605289048791,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.60467937793446,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.7779249017745,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.33649560782669,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.84750242246318,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.95371547226557,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.34612215467483,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-86.13990178495904,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.554054416041,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.68026377190706,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.5107507152985,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.62363551592021,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.31278545699905,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.2289101469317,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.9507953148417,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.54310660646492,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.40466432991245,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.02648735027871,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.03292589697624,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.67975452810049,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.3511483296506,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.84508969496478,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.75470292418858,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.64056070535933,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.96776277466473,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.88264714059738,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.18808597184754,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.40152780925841,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.39095169123848,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.12385806272421,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.89006038367657,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.18383112506999,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.78831737308515,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.23777424005407,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.60286849018242,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.40070357625277,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.35286341057264,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.66903345024517,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.27987493415776,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.34493640023145,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.02078629873895,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.08600440668383,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.43936708842435,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.77713956704063,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.63106421291158,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.07342673305843,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.26463704935239,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.96288844034261,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.29974612628756,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.74541837397928,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.45514087797322,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.778772753937,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.13335442544691,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.16678695573223,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.75570567137056,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.61341813355881,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.77623320003367,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.56547220716709,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.30755216295381,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.33729496876663,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.70426592393649,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.41522251404287,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.58524600695152,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.94601322449115,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.89483121466134,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.20358634441904,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.6133047398589,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-86.37210736614843,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.0270424341465,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.97567988022595,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.42284455560124,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.84118513208288,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.67532784945398,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.7845130735562,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.40838280042364,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.60942613011699,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.73622133010525,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.1310042065649,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.64023871787597,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.29834128426772,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.41421192758393,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.24093391345873,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.59962690884021,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.03547760408013,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.16616717616093,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.96113569458618,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.12412184320947,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.32437296818043,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.21017479457122,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.78725723480201,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.80718458032798,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.53081544722866,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.73055225088349,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.9665339214944,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.5308929350461,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.60179783728951,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.52640535244441,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.00824443764405,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.15795006397548,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.10674613370372,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.00181106766262,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.6156102567772,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.0511165111639,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.60585995305927,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.9229634509707,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.52296140197535,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.31964440964883,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.64915272008591,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.39730076496532,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.0532240602604,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.26888454438378,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.9323678711303,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.27496470539606,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.63980958395916,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.07902983686517,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.03851582561124,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.93959324994817,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.63617498831262,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.36112372970963,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.83654693364754,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.75466512709559,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.93616944939657,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.50895366229139,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.68436664954012,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.39327663950101,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.58448388213964,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.53883695506269,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.37560177584606,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.09092302495468,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.8300827517645,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.06425996227587,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.61837016432469,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.23355632294532,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.85187318640608,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.96613508422291,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.21522495565254,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.21553835315022,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.63328035260032,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.94230112583396,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.97718610784392,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.60161367466867,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.36180673775883,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.4679829055197,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.97420930581238,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.63706073633556,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.37174741329727,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.19602694678342,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.67893095869138,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.82526022060196,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.39968524837057,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.73989279592526,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.59162539527367,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.02432128897108,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.5001399297626,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.46222276510707,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-86.21664364769366,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.68892983263939,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.62143763160117,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.21618221459391,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.0186360011865,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.19695640493833,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.26545984351525,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.23209263834244,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-86.33372296633938,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.64740511930853,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.85030464051786,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.07665516596258,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.04898918594218,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.88485383716477,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-86.38750501834102,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.1030493826624,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.9236887817669,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.48049335749056,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-86.40358134198858,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.6408392404611,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.71310184476923,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.23383825960275,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.10364662756751,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.49185851009591,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.08936981147838,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.20644704578454,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.88623122503448,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.42423557911911,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.92108245722676,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.85380617005778,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.23225327544237,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.2931831132604,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.21034297823321,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.55118894180062,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.89581506216993,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.23881650078066,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.07029960254998,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.61750575746592,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-86.67487739649266,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.27617452994144,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.5079300706261,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.90916626322557,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.52761457742825,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.37305412905133,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.08685940722576,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.84771152997598,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.53128446653308,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.6997186565508,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.32193776185858,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.4248848883966,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.91314941436625,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.97397534481593,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.74242443161383,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.70550053329465,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.39966535690246,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.45688537026449,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.21786128231001,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.78738913183165,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.0493572602002,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.28670141189001,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.85264581187185,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.12348840551311,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.22160496157035,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.62064026038583,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.38787707985502,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.02464356370854,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.33434873106648,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.71257770113623,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.32039663037604,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.58866512926294,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.46723198832355,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.922606148161,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.87391728038132,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.49715879101991,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.72948308105833,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.81460902126922,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.75898169751922,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.91196828129381,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.07162948403709,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.6970900737414,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.72524832051846,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.76186905606505,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.60647778071757,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.19769475663318,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.13625147221977,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.93475909113099,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.71664323015517,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.84942255493499,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.7613466052933,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.76337284684121,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.57849647799632,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.12960375438762,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.53499802199164,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.34382440438436,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.55351153214572,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.25239524065765,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.80027062179273,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.30575688348199,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.77110162362142,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.31176301715057,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.31348778137466,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.21962620373415,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.71622972467911,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.0441045643465,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.41629275875093,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.20614319408193,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.82201160837472,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.22416293009277,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.8404944000268,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.00081400682402,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.4019729385403,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.44131134733847,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.48550790398453,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.05823525606819,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.46191100568102,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.88175117102425,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.94710368015674,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.10963619871055,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.97602854938602,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.75310524389027,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.5813131751613,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.60899328378513,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.94648909468508,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.37288721046218,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.42174122912101,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.87337281260662,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.26859704326836,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.46944595418582,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.194530536504,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.90706318677765,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.49632591900583,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.1719230144745,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.92064368508204,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.96672185338723,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.12410709846685,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.97442714818166,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.08175568879227,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.09336987959693,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.44974212768764,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.29703497291634,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.72366296907347,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.06324160444396,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.34912350878612,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.69318142301523,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.37234853221568,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.20561686965291,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.31599514249504,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.72881563610893,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.69954997411408,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.28311978527678,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.24978564113678,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.36547986447991,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-86.41270211674352,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.43646880322157,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.34701400151789,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.01016834396987,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.24478975734233,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.89398551525723,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.26324681135443,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.35712850685658,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.71651370695027,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.18094964415867,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.38281205088843,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.83416007757369,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.42600812253983,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.50690707079116,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.31252376934768,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.92443028218015,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.27048370256082,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.71331166158588,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.49073460400635,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.33593585340647,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.79172897506874,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.96147941159626,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.93803490894116,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.09765859945976,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.83259560824104,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.12342848727052,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.47041669984334,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.38074064062614,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.30936419586604,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.8466570861238,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.55720475158084,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.48985386623843,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.17112138116828,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.48657880145316,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.56869127796315,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.7395149103311,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.27112585732291,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.5307967579521,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.00181802880411,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.65687771993109,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.03741069911791,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.94088572992342,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.27382129639729,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.41405619056087,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.71914494622182,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.01371003657013,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.87405620056529,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.61937224187031,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.97813360335877,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.08069402060651,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.13209574786394,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.43517792095578,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.10035149411092,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.12296226431972,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.45362142030653,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.1382304390437,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.85349082947938,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.29883008454229,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.01874781022735,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.48697727132352,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.63491921400696,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.82769085973965,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.09201379429007,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.36822261351816,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.6556146514917,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.96798534548552,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.12711200888342,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.18432422791732,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.3486294218983,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.220267256951,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.88769519391329,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.87419419988191,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-87.41523571379264,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.90418249809562,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.5669863732061,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.7243799073133,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.74388095487562,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.16326791952031,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.64523648361198,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.03697200668076,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.11231418340346,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.62862434229486,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.89173848109021,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.70542530813336,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.99304672572401,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.29642209803526,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.36724264862188,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.7021893138222,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.88363697538588,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.87281584668783,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.81441341285273,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.84176166449006,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.35471150746521,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-84.61388887470657,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.96993574788023,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.83878167101284,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.53375251756545,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.09745316214888,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.9521913107146,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.48775176781673,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-86.18384369659844,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-86.38094019648487,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-85.02569129090558,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.88366193535356,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.51449134480616,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-85.40510256663856,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-83.33796548552598,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.911293517718,1,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,1,-84.60242819139503,0,-84.37271961467832
+ctgan,ProbabilityEstimation(KernelDensity()),12435,0,-83.84716207140293,1,-84.37271961467832
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.30693553544867563,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0016755648885156,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.5255578222553567,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0177567890685326,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.2711178419005114,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4184663351301827,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4283833908606898,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.018648672349934,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0123012463378203,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2525754806103121,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0139096485583554,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.09984316702067338,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.017943662159161,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.6773875822328194,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.433772798910602,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0010372576466846,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4278098216286759,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4294260389686615,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.5648392988985075,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.016089411378811,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4466763997724361,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.31354560524475683,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.25177362637568096,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4456705048330099,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.24730778926866703,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.431110873815756,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4319038471733154,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.33550564640723535,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.414873581332953,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4340293899342502,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4338228031503488,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.41458693541038083,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4303409852354638,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0099559105895715,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4258162101305298,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4333905240957283,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4424882685080733,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.4978945598789974,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.29078782771085676,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4326620867175968,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.28355715774381657,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.41231004224290885,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.20190829486473533,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.25845040560604565,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0065263135667704,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4394704092929649,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4647014263939793,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.060162797109421,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4262050980228531,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.36703061732409326,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4583802266625812,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.22382893861767636,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.428084952922017,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2369343944085689,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4294035611495477,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4502846421748696,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.5591397348337446,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4418261613776553,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.5159208429615818,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.20467848138764802,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.16605514381399022,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.3243983616562402,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3536328595886185,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.7194916553779424,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0247177895082493,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2609389622892063,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4220849336563375,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.6846679828975581,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3549063045693009,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0018111115762123,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4278141683051007,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4625649240490484,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3193040413442385,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0053845863211097,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4206330812201875,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.441196499686984,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.453737582868469,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.005944864972507,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.7241946456035235,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.36908732826821083,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.028100571796315,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4361783171015796,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4305284794699846,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.21886676677145764,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.21145920456942266,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.36876095078725035,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.38708965259314576,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4288948315586678,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.621670943419917,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.4521843693172585,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.509452855470656,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2288927772371158,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.006798812798509,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.434457037908997,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.24692973775440535,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.31966647541396725,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.20678646722372845,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4302794741917406,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4424724252265402,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4382337165600194,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.4554359052267183,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.20118089450846754,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4284750296137108,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4207118413859519,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4327286710398086,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4276519357288535,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.2578901780194516,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.19831951560206967,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3828691661060078,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4922165962776073,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.455023151612334,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4234547590682243,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4164202016384575,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.20108396330398076,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4177206195728387,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4797589555297557,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4327926053963236,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4824406699831196,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3339840865819938,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2505776449712202,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4674544371511198,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4383020522470278,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4652664116696987,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4193569533470058,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.013320263107104,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.42273323615555,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.5615872608090924,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.22435064305795377,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.28255706187669355,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4888322423734004,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.419028944910545,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4303945128105258,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.26588467488751205,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.5401995111238214,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.425742565030619,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4632602063588154,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.2699070711490609,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4576875193179561,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.29705012273459036,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.24092628613633926,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4526870612984073,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4434070410815147,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.420360778353273,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4277451427307426,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4202064887070167,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.20354461687626002,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.09579672687745612,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.3767550149129291,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4354732593003794,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.5025462061975634,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.5484713225033953,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4412571554554208,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4287121052954943,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4460699378162856,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4422415226458007,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4223023157271062,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.27042291395192253,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.27875428348204745,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.415647217190147,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4301138454515088,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.5289201642289463,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.1958110185485083,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4303617734523824,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2476716229984419,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4404961160620116,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.418193671732306,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4284494569931345,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0285707525734153,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.000876554068842,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4391517578130006,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3665376019725013,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4357374640376568,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4783040387489343,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0100588826834147,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0037862680855496,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4211432612536226,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.20633143485023062,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.1775039120329472,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4302365235283432,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.0456504501130403,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3731692226191028,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.24240600639593768,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.24040550975455247,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4482923966319161,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3142338730520145,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4397702177730631,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3835167877214146,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4849034142747195,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.27295181836021865,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.22818385813172598,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3576625179715309,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4522788634131485,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.432296690592868,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4351876543693372,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4387941267316753,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.30096759219734115,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4371395594941165,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4296714743639516,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.14507950652016452,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4269108897005232,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4564263858748157,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.13707301164759605,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.23183215985516745,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.3050588891082654,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3171041066354184,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.6673790376984692,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3935673419155664,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4780336616001284,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.16451456823378677,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.23739595544141834,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.21539785629837532,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.421712605065058,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4774860641089222,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.434864388689296,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4525660053681304,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.14352726990489528,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.1542901036557138,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0190397684417714,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4421010145994047,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.25933156561730925,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.22227919835568913,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.08638505975156045,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4285939906635023,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2813330223440706,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4801132029146438,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.23859058759155535,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.1924356506082839,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4278918455738612,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3771847986214254,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.3103394824891084,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4603544640818629,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4312772713525024,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4413404531645786,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4494660908634147,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3315151603584887,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.20692518247620129,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.462106611468163,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4554122305897907,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4654529262875866,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.431060556346949,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.09412028770108412,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4253370164483203,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3037695597664682,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.431543500905284,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4473453605667446,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4322582706292588,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.013308738700496,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.5423481325177848,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.423203077878145,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.21354218428574628,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.430221442162507,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.493290388152106,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0173876634020997,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2738459466128967,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.4397613745529319,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.443598345923759,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.012342165720047,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4183800611666018,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.2214319245155936,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.5290124820719468,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4351209585778268,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4459565105567123,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4237069730918386,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.432371540765148,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.24415281502689645,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.438863226778143,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.419157366191208,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0080636090475315,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.39177289970019724,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4330551030869563,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.2315589468900989,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.26734172923989064,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4507602353985012,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4329089305698368,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.5902948195988179,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.5252069037751128,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0264566402578557,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.31485797383134284,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.45382029341687263,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4527489818842896,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0213601402633516,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4259492455601916,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4284495051095716,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4397396072198883,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.146954211183325,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.20864455652872718,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0096455738263463,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.20452697882301815,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4292772413377488,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4185282908479793,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4316664059965822,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.015412089399557,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4270785067244698,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.21041779997234633,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.37384432606277507,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.13711915538131278,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3979098790401625,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.44303835693157784,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4420271668745868,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4297929688321869,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4701677884303153,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.0935111477702329,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4381010713851923,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4408055406883415,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4339122242073283,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4173944941410124,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.28767175366181913,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.5946111693764546,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.41722872430868635,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4239594199188144,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4271255194336854,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2191311162886358,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.5316470048506868,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.46535343765699,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.4017317635436391,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4306893872902455,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.38339803468653844,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.5478908955404003,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4322381804109134,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4144585224934279,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.23070304845723585,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.18914237239256923,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.011080800177478,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0988651556247193,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.4566272529376185,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.13284895401012203,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.015193707747297,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.21208034096988507,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4236909498173058,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2587480883265195,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.421957766474902,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4458560885873013,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4577738573826144,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.4462687690392328,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.35915141793458705,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4373591257290568,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0080191882607443,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.17316190035102696,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4190903390363072,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4428380392093645,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0010971686527816,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.29711817004516794,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.17645361479060748,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4303063785883625,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4163255825097232,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.07945442089020459,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.26889274101414834,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.4450435809162304,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.20066780068010742,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.428810317470864,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4805659862688645,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4286389841261649,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.22036769129669279,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0008582129655452,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0221243507451248,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0068952715052295,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4241060257448526,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4279664863416377,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.6002552065967773,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4283730787229139,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.20265291498087046,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4211173028723423,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.018132136556029,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.37523611047134603,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4156154758114017,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.18283853160438848,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.48147977826124827,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.4038895906819098,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4322113829794054,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4355329094807685,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.437134421126763,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.48578776543055924,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4603499565364069,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.3308613257181597,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4407125762394433,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.03615616456133838,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4191169163558024,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4295932533853315,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4385635699154602,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2270668493570839,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.26789332416808187,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2297868383734587,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4282408284120298,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4474834272927959,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4195534782227606,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.6701143561759962,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.4246558993911671,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.21496717572726798,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.425465131775508,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.06179487634224943,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0152091868266084,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2767728902949828,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.34749792622838793,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4152812832314716,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.044841855094457074,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4296634117177984,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.2195463844216391,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4284844785132036,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.5177121351587037,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.5209785320266495,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.494242466653179,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.11823837654617074,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3722532506179879,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.013047880313786,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.6106683482857935,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.032624927183647,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.427030066952984,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0089444248750454,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.1614501891457075,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.17201665442344274,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4308698605397416,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4344201164776427,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.43899576938808,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.445871905750527,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4410050355798347,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.36386762861550787,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.5658520623074281,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.32685312801072086,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4452545596733988,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4274804486085082,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.2673601156023692,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4382212199319209,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.28727768981728846,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4282450841531105,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.5080836430930682,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4265884513156812,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.443884266758464,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.1872578099402264,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4360855306235851,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4535757580835145,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4183567861938886,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.418656959700132,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.425037603941506,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4287524965612144,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.06076616268900966,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4215362680538306,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.0113251123358706,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.000583168608266,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4299826423533777,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.431108201849126,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4320960094253186,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4177057014149732,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.445311269512527,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.653811287375945,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4463896551830016,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4343640493326386,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4197831820139748,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.26649688996604676,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4244368030449681,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4299215053110947,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.438661336218899,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4148442425847825,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4155466997646378,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.4151303581153606,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.459290259749405,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4359755596237034,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4424917329743296,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.4935889079396621,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.448364088715764,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.06421133268060539,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.087631600612409,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.015418841823262,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.458188453622666,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4705822300140057,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.2704437471874562,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.5978394417733568,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.10287325598192673,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4553874230758685,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.6069109284933811,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4294217384819676,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.25673020980658007,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.5560619531570435,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4835311275673644,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.25823342153424556,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.479873209853193,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4566304381401656,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.3180934585711413,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.43481971645406814,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4501344005679122,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4171007081039144,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.26010423862095083,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4188124754683706,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.1677962458450218,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2589963171257787,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4253233059864787,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.433076595548959,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4295160237059348,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4269658202675932,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4402789646157805,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-1.4456643321391507,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-2.035239207298874,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.0174374711763465,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.18510237293606235,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.31684855311475524,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-1.4256112058334482,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-2.001057072079138,0,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.05841782083209872,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.29092374652803477,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,1,-0.27776899852176545,1,-1.4269974403108243
+ctgan,"ClosestDistance(L_2, accuracy)",12435,0,-0.2362946693680479,1,-1.4269974403108243
