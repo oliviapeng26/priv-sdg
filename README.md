@@ -1,6 +1,6 @@
 # Differential Privacy vs. Empirical Privacy: Benchmarking Tabular Synthetic Data Generators
 
-**NeurIPS 2026 Workshop: Beyond Private Training: The New Landscape of AI Privacy (InfPriv 2026)** · [Paper on OpenReview](https://openreview.net/forum?id=JrcvSDh0zL)
+**NeurIPS 2026 Workshop: Beyond Private Training: The New Landscape of AI Privacy (InfPriv 2026)** [OpenReview](https://openreview.net/forum?id=JrcvSDh0zL)
 
 Olivia Peng, Clément L. Canonne, Kanchana Thilakarathna (The University of Sydney)
 
